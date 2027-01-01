@@ -111,5 +111,19 @@
     "version": "0.0.2",
     "updated": "2026-11-28",
     "installSelf": false
+  },
+  {
+    "id": "shaxmat",
+    "repoName": "Shaxmat",
+    "title": "Shaxmat",
+    "category": "ilovalar",
+    "shortDesc": "Mat taktikalari va robotga qarshi 3D shaxmat.",
+    "fullDesc": "Mat taktikalari va robotga qarshi 3D shaxmat.",
+    "iconUrl": "https://azimaslamov.github.io/Shaxmat/icon-192.png",
+    "screenshots": [],
+    "liveUrl": "https://azimaslamov.github.io/Shaxmat/",
+    "version": "0.0.2",
+    "updated": "2026-12-11",
+    "installSelf": false
   }
 ]
